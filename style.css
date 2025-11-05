@@ -1,0 +1,163 @@
+/* =========================
+   GLOBAL STYLES - LIGHT THEME
+========================= */
+body {
+  background-color: #f9f9ff;
+  color: #333;
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5 {
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #2c2c54; /* deep purple */
+}
+
+p {
+  color: #555;
+}
+
+/* Links */
+a {
+  color: #4a47a3; /* purple-blue */
+  text-decoration: none;
+}
+a:hover {
+  color: #007bff; /* bright blue */
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+  background: #ffffff;
+  box-shadow: 0px 3px 6px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #4a47a3 !important;
+  transition: 0.3s;
+}
+
+.navbar-brand:hover,
+.nav-link:hover {
+  color: #007bff !important;
+  text-shadow: 0 0 6px rgba(74,71,163,0.6);
+}
+
+.nav-link {
+  color: #444 !important;
+  transition: 0.3s;
+}
+
+.nav-link.active {
+  color: #007bff !important;
+  font-weight: 600;
+  border-bottom: 2px solid #007bff;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero {
+  background: linear-gradient(135deg, #e6e6ff, #f9f9ff);
+  padding: 120px 0;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #2c2c54;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #666;
+}
+
+.glow-btn {
+  background: linear-gradient(90deg, #4a47a3, #007bff);
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1.1rem;
+  border-radius: 50px;
+  transition: 0.3s;
+  box-shadow: 0px 0px 10px rgba(74,71,163,0.3);
+}
+
+.glow-btn:hover {
+  background: linear-gradient(90deg, #007bff, #4a47a3);
+  box-shadow: 0px 0px 20px rgba(0,123,255,0.6);
+  transform: scale(1.05);
+}
+
+/* Glow effect for name & brand */
+.glow-active {
+  text-shadow: 0 0 15px #007bff, 0 0 25px #4a47a3;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+  background: #ffffff;
+  text-align: center;
+  padding: 15px;
+  color: #666;
+  margin-top: 50px;
+  border-top: 1px solid #ddd;
+}
+
+footer p {
+  margin: 0;
+}
+.profile-pic {
+  width: 200px;        /* image ka size */
+  height: 200px;       /* square hona zaroori hai */
+  object-fit: cover;   /* image zoom/crop hogi but circle me fit rahegi */
+  border-radius: 50%;  /* circle shape */
+  border: 4px solid #6a0dad; /* purple border (optional) */
+  box-shadow: 0 0 15px rgba(0, 0, 255, 0.5); /* blue glow effect */
+  transition: 0.3s;
+}
+
+.profile-pic:hover {
+  box-shadow: 0 0 25px rgba(138, 43, 226, 0.8); /* hover par glow */
+}
+.profile-pic {
+  width: 200px;        
+  height: 200px;       
+  object-fit: cover;   
+  border-radius: 50%;  
+  border: 4px solid #6a0dad; /* purple border */
+  box-shadow: 0 0 10px rgba(106, 13, 173, 0.4); 
+  transition: all 0.3s ease-in-out;
+  cursor: pointer; /* arrow banega */
+}
+
+.profile-pic:hover {
+  box-shadow: 0 0 25px rgba(138, 43, 226, 0.9),
+              0 0 40px rgba(0, 0, 255, 0.7); /* purple + blue glow */
+  transform: scale(1.05); /* thoda zoom bhi hoga */
+}
+.profile-pic {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 4px solid #6a0dad;
+  background: #fff; /* empty space ke liye */
+  object-fit: contain; /* full image show hogi */
+  padding: 5px; /* thoda space frame ke liye */
+  box-shadow: 0 0 10px rgba(106, 13, 173, 0.4);
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+.profile-pic:hover {
+  box-shadow: 0 0 25px rgba(138, 43, 226, 0.9),
+              0 0 40px rgba(0, 0, 255, 0.7);
+  transform: scale(1.05);
+}
